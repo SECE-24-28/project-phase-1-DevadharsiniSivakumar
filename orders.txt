@@ -1,0 +1,18 @@
+Order ID: 1
+Customer: Ajey
+Product: Milk
+Quantity: 2
+Total: 90.0
+--------------------
+Order ID: 1
+Customer: Ajey
+Product: Milk
+Quantity: 2
+Total: 90.0
+--------------------
+Order ID: 2
+Customer: Sathya
+Product: Paneer
+Quantity: 3
+Total: 276.0
+--------------------
